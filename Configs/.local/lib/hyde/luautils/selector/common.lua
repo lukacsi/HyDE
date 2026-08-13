@@ -339,6 +339,7 @@ function M.run(module, opts)
             end
             os.exit(1)
         end
+        os.execute("hyprctl reload >/dev/null 2>&1")
         print_item(item)
     elseif cli.waybar then
         module.waybar()
